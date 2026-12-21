@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>3 Ceylon Tours | Luxury Private Sri Lanka Tours &amp; Tailor-Made Journeys</title>
+    <meta name="description" content="Discover Sri Lanka with 3 Ceylon Tours in Galle. Explore Sigiriya, Ella, Kandy, Yala, Mirissa &amp; Galle Fort with custom 3D tour planning and private chauffeur-guided journeys." />
+    <meta name="keywords" content="3 Ceylon Tours, Sri Lanka tours, Galle travel agency, tailor-made Sri Lanka tour, Sigiriya, Ella, Kandy, Yala safari, Mirissa beach, private chauffeur Sri Lanka" />
+    <meta property="og:title" content="3 Ceylon Tours – Discover the Magic of Sri Lanka" />
+    <meta property="og:description" content="Your Journey, Our Passion. Private tailor-made Sri Lankan journeys crafted from Galle, Sri Lanka." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="/images/hero/hero-sigiriya.jpg" />
+    <meta name="theme-color" content="#00133B" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TravelAgency",
+        "name": "3 Ceylon Tours",
+        "description": "Luxury private chauffeur-guided tours and tailor-made travel experiences across Sri Lanka.",
+        "email": "Info3ceylontours@gmail.com",
+        "telephone": "+94764029705",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Galle",
+          "addressRegion": "Southern Province",
+          "addressCountry": "LK"
+        },
+        "sameAs": [
+          "https://www.instagram.com/3ceylontours/",
+          "https://www.tripadvisor.com/Attraction_Review-g297896-d34309567-Reviews-3_Ceylon_Tours-Galle_Galle_District_Southern_Province.html"
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-navy text-white antialiased selection:bg-gold/30 selection:text-white">
+    <div id="root"></div>
+    <script>
+      // If opened directly via file:// (double-clicking index.html), auto-open the running app or guide the user
+      if (window.location.protocol === 'file:') {
+        var rootEl = document.getElementById('root');
+        function showLauncherGuide() {
+          rootEl.innerHTML =
+            '<div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#00133B;color:#fff;font-family:system-ui,sans-serif;text-align:center">' +
+            '<div style="max-width:520px;padding:36px;border-radius:24px;border:1px solid rgba(200,164,94,0.45);background:rgba(0,12,38,0.85)">' +
+            '<div style="width:56px;height:56px;margin:0 auto 16px;border-radius:999px;border:1px solid #C8A45E;display:flex;align-items:center;justify-content:center;font-weight:700;color:#E6D09E;font-size:20px">3C</div>' +
+            '<h1 style="margin:0 0 10px;font-size:24px">3 Ceylon Tours</h1>' +
+            '<p style="margin:0 0 20px;font-size:14px;line-height:1.6;color:rgba(255,255,255,0.82)">This full-stack website runs on a local Node.js server for bookings, tours, and the admin dashboard. Double-click <strong>Start-3CeylonTours.bat</strong> in the project folder to start it automatically, or open:</p>' +
+            '<a href="http://localhost:3001" style="display:inline-block;padding:12px 26px;border-radius:999px;background:#C8A45E;color:#00133B;font-weight:700;text-decoration:none;font-size:13px;letter-spacing:0.08em;text-transform:uppercase">Open http://localhost:3001</a>' +
+            '<p style="margin:18px 0 0;font-size:12px;color:rgba(255,255,255,0.55)">Checking for running server automatically…</p>' +
+            '</div></div>';
+        }
+        function tryConnect() {
+          fetch('http://localhost:3001/api/health')
+            .then(function (r) { if (r.ok) window.location.replace('http://localhost:3001/'); })
+            .catch(function () {});
+        }
+        showLauncherGuide();
+        tryConnect();
+        setInterval(tryConnect, 2000);
+      }
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

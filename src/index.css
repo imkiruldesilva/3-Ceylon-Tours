@@ -1,0 +1,197 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #00133b;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-heading {
+    font-family: 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+/* Luxury glassmorphism utilities */
+.glass-nav {
+  background: rgba(0, 19, 59, 0.72);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(200, 164, 94, 0.22);
+}
+
+.glass-nav-transparent {
+  background: linear-gradient(180deg, rgba(0, 12, 38, 0.82) 0%, rgba(0, 19, 59, 0.18) 80%, transparent 100%);
+}
+
+.glass-card-dark {
+  background: rgba(0, 19, 59, 0.62);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.glass-card-light {
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(0, 19, 59, 0.08);
+}
+
+.text-gold-shimmer {
+  background: linear-gradient(120deg, #f3dfaf 0%, #c8a45e 45%, #fff0c7 75%, #c8a45e 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 5s linear infinite;
+}
+
+.btn-luxury-gold {
+  @apply relative inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-[#DFC281] via-[#C8A45E] to-[#B08940] px-7 py-3.5 text-sm font-semibold tracking-wider uppercase text-navy shadow-gold transition-all duration-300 hover:scale-[1.03] hover:shadow-xl active:scale-[0.99];
+}
+
+.btn-luxury-outline {
+  @apply relative inline-flex items-center justify-center gap-2 rounded-full border border-white/50 bg-white/10 backdrop-blur-md px-7 py-3.5 text-sm font-semibold tracking-wider uppercase text-white transition-all duration-300 hover:bg-white hover:text-navy hover:border-white hover:scale-[1.03];
+}
+
+.btn-luxury-navy {
+  @apply relative inline-flex items-center justify-center gap-2 rounded-full bg-navy px-7 py-3.5 text-sm font-semibold tracking-wider uppercase text-white shadow-luxury transition-all duration-300 hover:bg-navy-600 hover:scale-[1.02];
+}
+
+.section-label {
+  @apply inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.28em] text-gold-light;
+}
+
+.section-label::before,
+.section-label::after {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.section-label-left {
+  @apply inline-flex items-center gap-2.5 text-xs font-semibold uppercase tracking-[0.26em] text-gold;
+}
+
+.section-label-left::before {
+  content: '';
+  display: inline-block;
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+}
+
+/* Custom MapLibre GL luxury marker & popup styling */
+.maplibregl-popup-content {
+  background: #00133b !important;
+  color: #ffffff !important;
+  border: 1px solid rgba(200, 164, 94, 0.45) !important;
+  border-radius: 16px !important;
+  padding: 0 !important;
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(0, 8, 26, 0.55) !important;
+}
+
+.maplibregl-popup-tip {
+  border-top-color: #00133b !important;
+  border-bottom-color: #00133b !important;
+}
+
+.maplibregl-popup-close-button {
+  color: #ffffff !important;
+  background: rgba(0, 19, 59, 0.72) !important;
+  border-radius: 9999px !important;
+  width: 26px !important;
+  height: 26px !important;
+  top: 8px !important;
+  right: 8px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  font-size: 16px !important;
+}
+
+.maplibregl-ctrl-group {
+  background: rgba(0, 19, 59, 0.85) !important;
+  border: 1px solid rgba(200, 164, 94, 0.35) !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+
+.maplibregl-ctrl-group button {
+  filter: invert(1);
+}
+
+/* Route pulse keyframe */
+@keyframes markerPulse {
+  0% { transform: scale(1); opacity: 0.9; }
+  70% { transform: scale(2.2); opacity: 0; }
+  100% { transform: scale(2.2); opacity: 0; }
+}
+
+.marker-pulse-ring {
+  animation: markerPulse 2.2s ease-out infinite;
+}
+
+/* Luxury custom scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000c26;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 164, 94, 0.45);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 164, 94, 0.78);
+}
+
+/* Subtle Christmas garland border accent when toggled in admin */
+.christmas-ribbon {
+  background: repeating-linear-gradient(
+    90deg,
+    #8b1e2d 0px,
+    #8b1e2d 18px,
+    #0e4f3c 18px,
+    #0e4f3c 36px,
+    #c8a45e 36px,
+    #c8a45e 44px
+  );
+  height: 4px;
+}
+
+/* Masonry grid fallback */
+.masonry-grid {
+  column-gap: 1.25rem;
+}
+
+@media (min-width: 640px) {
+  .masonry-grid { column-count: 2; }
+}
+
+@media (min-width: 1024px) {
+  .masonry-grid { column-count: 3; }
+}
+
+.masonry-item {
+  break-inside: avoid;
+  margin-bottom: 1.25rem;
+}

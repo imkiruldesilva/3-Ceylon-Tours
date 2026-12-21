@@ -1,0 +1,408 @@
+[
+  {
+    "name": "sigiriya",
+    "status": "ok",
+    "webPath": "/images/destinations/sigiriya.jpg",
+    "title": "File:Sigiriya, Rock Fortress.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigiriya,_Rock_Fortress.jpg",
+    "width": 1440,
+    "height": 957,
+    "bytes": 1023617,
+    "author": "Tlbatt",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "dambulla",
+    "status": "ok",
+    "webPath": "/images/destinations/dambulla.jpg",
+    "title": "File:Dambulla cave temple 48.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dambulla_cave_temple_48.JPG",
+    "bytes": 374760,
+    "author": "Cherubino",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "name": "anuradhapura",
+    "status": "ok",
+    "webPath": "/images/destinations/anuradhapura.jpg",
+    "title": "File:Ruwanwelisaya Anuradhapura Sri Lanka 2.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruwanwelisaya_Anuradhapura_Sri_Lanka_2.jpg",
+    "width": 1440,
+    "height": 970,
+    "bytes": 826473,
+    "author": "Philip Nalangan",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "polonnaruwa",
+    "status": "ok",
+    "webPath": "/images/destinations/polonnaruwa.jpg",
+    "title": "File:Gal Vihara Polonnaruwa 1.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gal_Vihara_Polonnaruwa_1.jpg",
+    "width": 1440,
+    "height": 946,
+    "bytes": 970343,
+    "author": "Philip Nalangan",
+    "license": "CC BY 4.0"
+  },
+  {
+    "name": "kandy",
+    "status": "ok",
+    "webPath": "/images/destinations/kandy.jpg",
+    "title": "File:Kandy Lake (5478630911).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kandy_Lake_(5478630911).jpg",
+    "width": 1440,
+    "height": 956,
+    "bytes": 539693,
+    "author": "Jorge Láscar from Australia",
+    "license": "CC BY 2.0"
+  },
+  {
+    "name": "galle-fort",
+    "status": "ok",
+    "webPath": "/images/destinations/galle-fort.jpg",
+    "title": "File:Evening galle fort.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Evening_galle_fort.jpg",
+    "bytes": 188515,
+    "author": "Gishan Dilruwan",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "ella",
+    "status": "ok",
+    "webPath": "/images/destinations/ella.jpg",
+    "title": "File:Nine arches bridge.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nine_arches_bridge.jpg",
+    "bytes": 471345,
+    "author": "AntanO",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "nuwara-eliya",
+    "status": "ok",
+    "webPath": "/images/destinations/nuwara-eliya.jpg",
+    "title": "File:Nuwara Eliya, Sri Lanka - panoramio (2).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuwara_Eliya,_Sri_Lanka_-_panoramio_(2).jpg",
+    "bytes": 412846,
+    "author": "Jacek Lesniowski",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "name": "haputale",
+    "status": "ok",
+    "webPath": "/images/destinations/haputale.jpg",
+    "title": "File:Lipton's seat.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lipton%27s_seat.jpg",
+    "bytes": 249918,
+    "author": "Adbar",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "name": "horton-plains",
+    "status": "ok",
+    "webPath": "/images/destinations/horton-plains.jpg",
+    "title": "File:Amazing view in Horton Plains.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazing_view_in_Horton_Plains.jpg",
+    "bytes": 363936,
+    "author": "Kavindu G",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "adams-peak",
+    "status": "ok",
+    "webPath": "/images/destinations/adams-peak.jpg",
+    "title": "File:Sunrise from the top of Sri Pada (Adam's Peak) Sri Lanka.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunrise_from_the_top_of_Sri_Pada_(Adam%27s_Peak)_Sri_Lanka.jpg",
+    "bytes": 264235,
+    "author": "Eli Solidum",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "mirissa",
+    "status": "ok",
+    "webPath": "/images/destinations/mirissa.jpg",
+    "title": "File:Mirissa, sunset (6517708167).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirissa,_sunset_(6517708167).jpg",
+    "bytes": 152637,
+    "author": "Arian Zwegers",
+    "license": "CC BY 2.0"
+  },
+  {
+    "name": "unawatuna",
+    "status": "ok",
+    "webPath": "/images/destinations/unawatuna.jpg",
+    "title": "File:Unawatuna.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Unawatuna.jpg",
+    "bytes": 368642,
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "name": "bentota",
+    "status": "ok",
+    "webPath": "/images/destinations/bentota.jpg",
+    "title": "File:Bentota Beach - panoramio.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bentota_Beach_-_panoramio.jpg",
+    "bytes": 257169,
+    "author": "Pavan Lulla",
+    "license": "CC BY 3.0"
+  },
+  {
+    "name": "hikkaduwa",
+    "status": "ok",
+    "webPath": "/images/destinations/hikkaduwa.jpg",
+    "title": "File:Hikkaduwa beach.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hikkaduwa_beach.JPG",
+    "bytes": 109413,
+    "author": "Krankman",
+    "license": "CC BY 3.0"
+  },
+  {
+    "name": "arugam-bay",
+    "status": "ok",
+    "webPath": "/images/destinations/arugam-bay.jpg",
+    "title": "File:Arugam1.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arugam1.jpg",
+    "bytes": 572083,
+    "author": "KanoaWithington at English Wikipedia",
+    "license": "Public domain"
+  },
+  {
+    "name": "trincomalee",
+    "status": "ok",
+    "webPath": "/images/destinations/trincomalee.jpg",
+    "title": "File:Aathikoneswaram.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aathikoneswaram.jpg",
+    "bytes": 221677,
+    "author": "Umapathy",
+    "license": "Public domain"
+  },
+  {
+    "name": "yala",
+    "status": "ok",
+    "webPath": "/images/destinations/yala.jpg",
+    "title": "File:Sri Lankan Leopard yala.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sri_Lankan_Leopard_yala.jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 1001650,
+    "author": "Sathsara Panchali",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "udawalawe",
+    "status": "ok",
+    "webPath": "/images/destinations/udawalawe.jpg",
+    "title": "File:Elephant near Spillgate Udawalawe Dam 2012 - panoramio.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_near_Spillgate_Udawalawe_Dam_2012_-_panoramio.jpg",
+    "bytes": 383674,
+    "author": "Pol van den Scheetek…",
+    "license": "CC BY 3.0"
+  },
+  {
+    "name": "minneriya",
+    "status": "ok",
+    "webPath": "/images/destinations/minneriya.jpg",
+    "title": "File:Minneriya National Park (7568371704).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Minneriya_National_Park_(7568371704).jpg",
+    "bytes": 353277,
+    "author": "shankar s. from Dubai, united arab emirates",
+    "license": "CC BY 2.0"
+  },
+  {
+    "name": "sinharaja",
+    "status": "ok",
+    "webPath": "/images/destinations/sinharaja.jpg",
+    "title": "File:20160128 Sri Lanka 4127 Sinharaja Forest Reserve sRGB (25648600912).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160128_Sri_Lanka_4127_Sinharaja_Forest_Reserve_sRGB_(25648600912).jpg",
+    "bytes": 563724,
+    "author": "Dan Lundberg",
+    "license": "CC BY-SA 2.0"
+  },
+  {
+    "name": "wilpattu",
+    "status": "ok",
+    "webPath": "/images/destinations/wilpattu.jpg",
+    "title": "File:Elephant corridor Willpattu, Shri Lanka 2012 September.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elephant_corridor_Willpattu,_Shri_Lanka_2012_September.JPG",
+    "bytes": 378386,
+    "author": "Falgunsinhji",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "name": "negombo",
+    "status": "ok",
+    "webPath": "/images/destinations/negombo.jpg",
+    "title": "File:Negombo, Lagoon, 2025-08 CN-01.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Negombo,_Lagoon,_2025-08_CN-01.jpg",
+    "bytes": 245446,
+    "author": "Steffen Schmitz (more photos)",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "hero-sigiriya",
+    "status": "ok",
+    "webPath": "/images/hero/hero-sigiriya.jpg",
+    "title": "File:Old fortification in Sigiriya.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Old_fortification_in_Sigiriya.jpg",
+    "bytes": 363084,
+    "author": "Dinkum",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "name": "hero-ella-train",
+    "status": "missing"
+  },
+  {
+    "name": "hero-tea",
+    "status": "ok",
+    "webPath": "/images/hero/hero-tea.jpg",
+    "title": "File:20160127 Sri Lanka 4060 crop sRGB (25674524341).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160127_Sri_Lanka_4060_crop_sRGB_(25674524341).jpg",
+    "bytes": 618884,
+    "author": "Dan Lundberg",
+    "license": "CC BY-SA 2.0"
+  },
+  {
+    "name": "hero-coast",
+    "status": "ok",
+    "webPath": "/images/hero/hero-coast.jpg",
+    "title": "File:Stelzenfischer Stri Lanka.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stelzenfischer_Stri_Lanka.jpg",
+    "bytes": 321603,
+    "author": "Sebastianjude",
+    "license": "CC BY-SA 3.0"
+  },
+  {
+    "name": "hero-wildlife",
+    "status": "missing"
+  },
+  {
+    "name": "waterfall-ravana",
+    "status": "ok",
+    "webPath": "/images/gallery/waterfall-ravana.jpg",
+    "title": "File:Rawana Ella Falls (23343682506).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rawana_Ella_Falls_(23343682506).jpg",
+    "bytes": 424193,
+    "author": "Ankur Panchbudhe from Pune, India",
+    "license": "CC BY 2.0"
+  },
+  {
+    "name": "waterfall-diyaluma",
+    "status": "ok",
+    "webPath": "/images/gallery/waterfall-diyaluma.jpg",
+    "title": "File:Diyaluma waterfall.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diyaluma_waterfall.jpg",
+    "bytes": 661766,
+    "author": "Oshan7",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "food-rice-curry",
+    "status": "ok",
+    "webPath": "/images/gallery/food-rice-curry.jpg",
+    "title": "File:Food review at taco bell by ceylon castellan.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Food_review_at_taco_bell_by_ceylon_castellan.jpg",
+    "bytes": 227181,
+    "author": "Nayanakeagalakada",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "food-hoppers",
+    "status": "ok",
+    "webPath": "/images/gallery/food-hoppers.jpg",
+    "title": "File:White Paalappam.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Paalappam.JPG",
+    "width": 1440,
+    "height": 960,
+    "bytes": 315580,
+    "author": "Shobha Elizabeth John",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "adventure-rafting",
+    "status": "ok",
+    "webPath": "/images/gallery/adventure-rafting.jpg",
+    "title": "File:KitulgalaRafting-March2013-01.JPG",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:KitulgalaRafting-March2013-01.JPG",
+    "bytes": 284492,
+    "author": "Rehman Abubakr",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "adventure-hiking",
+    "status": "ok",
+    "webPath": "/images/gallery/adventure-hiking.jpg",
+    "title": "File:Little adams peak, Ella Sri Lanka.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Little_adams_peak,_Ella_Sri_Lanka.jpg",
+    "bytes": 429163,
+    "author": "Gayan Perera",
+    "license": "CC BY-SA 4.0"
+  },
+  {
+    "name": "culture-perahera",
+    "status": "ok",
+    "webPath": "/images/gallery/culture-perahera.jpg",
+    "title": "File:Kandy lake on pere hare night - panoramio.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kandy_lake_on_pere_hare_night_-_panoramio.jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 433539,
+    "author": "Omar AV",
+    "license": "CC BY 3.0"
+  },
+  {
+    "name": "tea-plucking",
+    "status": "ok",
+    "webPath": "/images/gallery/tea-plucking.jpg",
+    "title": "File:Tea Picking, Nuwara Eliya (7228014592).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tea_Picking,_Nuwara_Eliya_(7228014592).jpg",
+    "bytes": 752079,
+    "author": "Antony Stanley from Gloucester, UK",
+    "license": "CC BY-SA 2.0"
+  },
+  {
+    "name": "hotel-experience",
+    "status": "ok",
+    "webPath": "/images/gallery/hotel-experience.jpg",
+    "title": "File:View from Heritance Kandalama - 5829408332.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Heritance_Kandalama_-_5829408332.jpg",
+    "width": 1440,
+    "height": 808,
+    "bytes": 1236775,
+    "author": "David Leo Veksler",
+    "license": "CC BY 2.0"
+  },
+  {
+    "name": "beach-whale",
+    "status": "ok",
+    "webPath": "/images/gallery/beach-whale.jpg",
+    "title": "File:Mirissa, whale watching, blue whale (6917912897).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mirissa,_whale_watching,_blue_whale_(6917912897).jpg",
+    "width": 1440,
+    "height": 960,
+    "bytes": 224973,
+    "author": "Arian Zwegers",
+    "license": "CC BY 2.0"
+  },
+  {
+    "name": "wildlife-peacock",
+    "status": "ok",
+    "webPath": "/images/gallery/wildlife-peacock.jpg",
+    "title": "File:Peacock (7568514462).jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peacock_(7568514462).jpg",
+    "bytes": 234871,
+    "author": "shankar s. from Dubai, united arab emirates",
+    "license": "CC BY 2.0"
+  },
+  {
+    "name": "culture-sigiriya-frescoes",
+    "status": "ok",
+    "webPath": "/images/gallery/culture-sigiriya-frescoes.jpg",
+    "title": "File:Sigiriya terraced gardens.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sigiriya_terraced_gardens.jpg",
+    "bytes": 499664,
+    "author": "Bernard Gagnon",
+    "license": "CC BY-SA 3.0"
+  }
+]
